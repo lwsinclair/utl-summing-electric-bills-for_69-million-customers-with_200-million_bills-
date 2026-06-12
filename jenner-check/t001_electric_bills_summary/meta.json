@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_electric_bills_summary",
+  "source_file": "utl-summing-electric-bills-for_69-million-customers-with_200-million_bills-.sas",
+  "source_blob_sha": "HEAD",
+  "source_commit": "HEAD",
+  "tier": "real_data",
+  "notes": "Core PROC SUMMARY multi-table aggregation pattern from the original script. Original uses %array/%do_over macros to generate 100 tables with ~2M rows, then SYSTASK parallel batch jobs. This bundle exercises the identical DATA step + view + PROC SUMMARY CLASS/VAR/OUTPUT chain at small scale (3 tables x 30 rows, 10 distinct customers), using the same id/bil/sumcnt/sumbil variable names and two-phase rollup design."
+}
